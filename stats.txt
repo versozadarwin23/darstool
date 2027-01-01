@@ -3,5 +3,5 @@ Total Users: 1234
 Total Online: 56
 Total Login: 789
 Server Status: Online
-Last Updated: 2027-01-01 12:27:27
-Uptime:  days
+Last Updated: 2027-01-01 12:27:38
+Uptime: 1097 days
