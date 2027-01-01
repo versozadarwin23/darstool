@@ -1,8 +1,7 @@
-[Darstool Monitoring Stats]
-Total Users: 1500
-Total Online: 89
-Total Login: 920
-Server Status: Online
-Last Updated: 2027-01-01 12:32:25
-Uptime: 1097 days
-Tested: 12:32:25
+[DarsUnlocker Monitor]
+Total Users: 1234
+Total Online: 56
+Total Login: 789
+Status: Online
+Last Updated: 2027-01-01 04:41:04 UTC
+Source: PowerShell Sync (Primary)
